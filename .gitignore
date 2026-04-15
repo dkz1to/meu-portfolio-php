@@ -1,0 +1,11 @@
+# Docker e Sistema
+.docker/
+.env
+
+# Logs e Cache
+*.log
+.DS_Store
+Thumbs.db
+
+# Ignorar o diretório de dados do MySQL se você criar um futuramente
+mysql_data/
